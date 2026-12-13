@@ -25,8 +25,9 @@ I'm passionate about programming, problem-solving, and learning new technologies
 To start my career as a Software Engineer, contribute to real-world projects, and continuously grow as a developer.
 
 📫 Connect With Me
-
-- LinkedIn:https://www.linkedin.com/in/ritu-sangwan-980346306?utm_source=share_via&utm_content=profile&utm_medium=member_android
+<>Markdown
+[LinkedIn](https://www.linkedin.com/in/ritu-sangwan-980346306/)
+- LinkedIn:
 - Email:ritusangwan789@gmail.com
 
 ## 📊 GitHub Statistics
