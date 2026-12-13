@@ -26,7 +26,7 @@ To start my career as a Software Engineer, contribute to real-world projects, an
 
 📫 Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/ritu-sangwan-980346306/)
+- Linkedin:[LinkedIn](https://www.linkedin.com/in/ritu-sangwan-980346306/)
 
 - Email:ritusangwan789@gmail.com
 
