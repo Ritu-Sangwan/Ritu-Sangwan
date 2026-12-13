@@ -36,7 +36,7 @@ To start my career as a Software Engineer, contribute to real-world projects, an
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ritu-Sangwan&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ritu-Sangwan&layout=compact&theme=tokyonight&langs_count=10)
 
 ## 🔥 GitHub Contribution Streak
 
